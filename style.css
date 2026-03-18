@@ -1,0 +1,161 @@
+body{
+margin:0;
+font-family:sans-serif;
+background:linear-gradient(180deg,#06062c,#0f1e4b);
+color:white;
+text-align:center;
+}
+
+.center{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+padding:20px;
+box-sizing:border-box;
+}
+
+.hidden{
+display:none;
+}
+
+/* HEART */
+.heart-svg {
+  width: 140px;
+  height: 140px;
+}
+
+/* SCAN LINE */
+.scanline {
+  width: 200px;
+  height: 3px;
+  background: #00ffff;
+  margin-top: 20px;
+  animation: scan 2s infinite;
+}
+
+@keyframes scan {
+  0% { transform: translateY(-40px); }
+  50% { transform: translateY(40px); }
+  100% { transform: translateY(-40px); }
+}
+
+/* CARD */
+.card{
+background:#1b1b3b;
+padding:30px;
+border-radius:20px;
+width:90%;
+max-width:320px;
+}
+
+.teddy{
+width:80px;
+border-radius:50%;
+margin-bottom:15px;
+}
+
+button{
+margin-top:20px;
+padding:12px 25px;
+border:none;
+border-radius:30px;
+background:#ff3c8f;
+color:white;
+font-size:16px;
+cursor:pointer;
+}
+
+/* BALLOONS */
+.balloons{
+display:flex;
+gap:20px;
+flex-wrap:wrap;
+justify-content:center;
+margin-top:20px;
+}
+
+.balloon{
+width:50px;
+height:70px;
+background:red;
+border-radius:50%;
+position:relative;
+transition:0.3s;
+}
+
+.balloon::after{
+content:"";
+width:2px;
+height:40px;
+background:white;
+position:absolute;
+bottom:-40px;
+left:50%;
+}
+
+#words{
+margin-top:60px;
+font-size:22px;
+}
+
+/* CAKE */
+.cake{
+width:70%;
+max-width:250px;
+margin:20px 0;
+}
+
+.rainbow{
+font-size:32px;
+background:linear-gradient(90deg,red,orange,yellow,green,blue,purple);
+-webkit-background-clip:text;
+color:transparent;
+}
+
+/* ENVELOPE */
+.envelope{
+width:80%;
+max-width:220px;
+height:140px;
+background:#fff0f0;
+border:2px solid #e0b5b5;
+position:relative;
+cursor:pointer;
+}
+
+.flap{
+position:absolute;
+width:100%;
+height:100%;
+background:#ffd6d6;
+clip-path:polygon(0 0,100% 0,50% 60%);
+transition:0.6s;
+}
+
+.envelope.open .flap{
+transform:rotateX(180deg);
+}
+
+/* LETTER */
+.letter{
+background:white;
+color:#333;
+padding:20px;
+width:90%;
+max-width:300px;
+border-radius:10px;
+font-family:cursive;
+box-shadow:0 0 20px rgba(0,0,0,0.4);
+}
+
+/* 📱 Responsive */
+@media (min-width:768px){
+.rainbow{ font-size:40px; }
+.balloon{ width:60px; height:80px; }
+}
+
+@media (min-width:1024px){
+.rainbow{ font-size:50px; }
+}

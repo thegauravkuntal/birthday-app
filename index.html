@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Birthday</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- HEART SCANNER -->
+<div id="scanner" class="center">
+
+<svg class="heart-svg" viewBox="0 0 200 200">
+  <defs>
+    <clipPath id="heartClip">
+      <path d="M100 180 
+               C20 120, 0 80, 40 40 
+               C70 10, 100 40, 100 60 
+               C100 40, 130 10, 160 40 
+               C200 80, 180 120, 100 180 Z"/>
+    </clipPath>
+  </defs>
+
+  <image 
+    href="friends.jpeg" 
+    width="200" 
+    height="200" 
+    clip-path="url(#heartClip)" 
+    preserveAspectRatio="xMidYMid slice"/>
+</svg>
+
+<div class="scanline"></div>
+
+<p>Scanning Heart...</p>
+
+</div>
+
+
+<!-- CARDS -->
+<div id="cards" class="center hidden">
+
+<div class="card">
+
+<img src="teddy.png" class="teddy">
+
+<p id="cardText"></p>
+
+<button id="nextBtn">Next</button>
+
+</div>
+
+</div>
+
+
+<!-- BALLOONS -->
+<div id="balloonPage" class="center hidden">
+
+<h3>Pop the balloons!</h3>
+
+<div class="balloons">
+
+<div class="balloon" id="b1"></div>
+<div class="balloon" id="b2"></div>
+<div class="balloon" id="b3"></div>
+<div class="balloon" id="b4"></div>
+
+</div>
+
+<div id="words"></div>
+
+</div>
+
+
+<!-- CAKE -->
+<div id="cakePage" class="center hidden">
+
+<h1 class="rainbow">Happy Birthday</h1>
+
+<img src="cake.png" class="cake">
+
+<button onclick="openEnvelope()">Cut the Cake</button>
+
+</div>
+
+
+<!-- ENVELOPE -->
+<div id="envelopePage" class="center hidden">
+
+<div class="envelope" onclick="openLetter()">
+<div class="flap"></div>
+</div>
+
+<p>Tap to open</p>
+
+</div>
+
+
+<!-- LETTER -->
+<div id="letterPage" class="center hidden">
+
+<div class="letter">
+<p id="typing"></p>
+</div>
+
+</div>
+
+
+<!-- 🎵 AUDIO FILES -->
+<!-- 🎵 SINGLE BACKGROUND MUSIC -->
+<audio id="bgMusic" autoplay loop>
+  <source src="birthday.mp3" type="audio/mpeg">
+</audio>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
