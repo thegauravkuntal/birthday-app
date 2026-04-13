@@ -107,3 +107,24 @@ function typeText(){
     setTimeout(typeText, 40);
   }
 }
+
+
+function checkPassword(){
+  let input = document.getElementById("passwordInput").value;
+
+  let correctPassword = "renu123"; // 🔑 yahan apna password set karo
+
+  if(input === correctPassword){
+    document.getElementById("lockScreen").style.display = "none";
+    document.getElementById("scanner").classList.remove("hidden");
+
+    // scanner animation start
+    setTimeout(()=>{
+      document.getElementById("scanner").classList.add("hidden");
+      document.getElementById("cards").classList.remove("hidden");
+    },4000);
+
+  } else {
+    document.getElementById("errorMsg").innerText = "Wrong password 😢";
+  }
+}
