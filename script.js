@@ -28,7 +28,7 @@ setTimeout(()=>{
 
 // 💌 CARD TEXTS
 let texts = [
-  "Our bond in three words — Sweet, Loyal & My Rock",
+  "Our bond in three words — Sweet, Loyal & My eternal forever",
   "The vibe between us? Sweet & Warm",
   "Happy Birthday!",
   "I made something special for you"
@@ -97,7 +97,7 @@ function openLetter(){
 
 
 // ✍️ TYPING EFFECT
-let msg = "Happy Birthday, Kanishka ❤️ You’re not just special, you’re the reason my days feel complete.";
+let msg = "Dear Renu Sending You A Box Of Happiness In SunShine Rain Or Even Snow I`LL Always Be By Your Side I LOVE YOU Baby";
 let x = 0;
 
 function typeText(){
