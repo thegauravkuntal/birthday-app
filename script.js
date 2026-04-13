@@ -28,9 +28,9 @@ setTimeout(()=>{
 
 // 💌 CARD TEXTS
 let texts = [
-  "Our bond in three words — Sweet, Loyal & My eternal forever",
+  "Our bond in three words — Sweet, Loyal & My forever",
   "The vibe between us? Sweet & Warm",
-  "Happy Birthday!",
+  "Very happiest birthday my love !",
   "I made something special for you"
 ];
 
