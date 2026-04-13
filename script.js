@@ -80,6 +80,12 @@ function startBalloons(){
 // 🎂 CAKE → ENVELOPE
 function openEnvelope(){
   document.getElementById("cakePage").classList.add("hidden");
+  document.getElementById("imagePage").classList.remove("hidden");
+}
+
+
+function goToEnvelope(){
+  document.getElementById("imagePage").classList.add("hidden");
   document.getElementById("envelopePage").classList.remove("hidden");
 }
 

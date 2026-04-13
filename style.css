@@ -159,3 +159,21 @@ box-shadow:0 0 20px rgba(0,0,0,0.4);
 @media (min-width:1024px){
 .rainbow{ font-size:50px; }
 }
+
+
+
+
+.img-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 120px);
+  gap: 10px;
+  justify-content: center;
+  margin: 15px 0;
+}
+
+.img-grid img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 10px;
+}
