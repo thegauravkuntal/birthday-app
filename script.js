@@ -112,7 +112,7 @@ function typeText(){
 function checkPassword(){
   let input = document.getElementById("passwordInput").value;
 
-  let correctPassword = "renu123"; // 🔑 yahan apna password set karo
+  let correctPassword = "12042003"; // 🔑 yahan apna password set karo
 
   if(input === correctPassword){
     document.getElementById("lockScreen").style.display = "none";
